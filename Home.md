@@ -6,4 +6,4 @@ Visually, Dasty provides numerous advantages over other DAS clients. Space is us
 
 Dasty3 is based on a plug-in architecture. It emphasises extendibility, plug-in customisation, and interoperability –e.g. data exchange amongst plug-ins. The architecture also makes it easy for developers to integrate Dasty3 into existing Web applications as well as to configure the look-and-feel by defining customised templates.
 
-![](http://dasty.googlecode.com/svn/wiki/dasty3_figure_paper.PNG)
+![Figure 1](http://dasty.googlecode.com/svn/wiki/dasty3_figure_paper.PNG)
